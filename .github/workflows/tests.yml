@@ -2,11 +2,13 @@ name: tests
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Python 3.8 is available in the Ubuntu 22.04 tool cache.
+    runs-on: ubuntu-22.04
     strategy:
       matrix:
         python-version: ["3.8", "3.10", "3.12"]
