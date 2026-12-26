@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+
+# user-specific calibration and captured data
+calib.json
+frame/
+*.bag
+*.npy
+*.jpg
+*.jpeg
+*.png
+eval_vis*.jpg
+
+# keep the bundled synthetic demo assets
+!examples/demo_frame/cloud.npy
+!examples/demo_frame/image.jpg
+!docs/demo.jpg

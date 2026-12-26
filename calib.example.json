@@ -1,0 +1,14 @@
+{
+  "camera": {
+    "camera_model": "plumb_bob",
+    "intrinsics": [1000.0, 1000.0, 640.0, 360.0],
+    "distortion_coeffs": [0.0, 0.0, 0.0, 0.0, 0.0]
+  },
+  "meta": {
+    "image_topic": "/usb_cam0/image_raw",
+    "points_topic": "/point_cloud_raw"
+  },
+  "results": {
+    "T_lidar_camera": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  }
+}
